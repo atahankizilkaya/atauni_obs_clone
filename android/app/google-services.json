@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "185506857147",
+    "firebase_url": "https://ogrencibilgisistemi-f353c-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "ogrencibilgisistemi-f353c",
+    "storage_bucket": "ogrencibilgisistemi-f353c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185506857147:android:6b65edb470ccd66337699e",
+        "android_client_info": {
+          "package_name": "com.atak.apps.obs"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "185506857147-5pkjj16pc0pml2q80gr40e6ga236pq9s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPa5wsdBHl7Ftv06n5UNdMdvzpGJVEOBE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "185506857147-5pkjj16pc0pml2q80gr40e6ga236pq9s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
